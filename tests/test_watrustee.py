@@ -18,7 +18,7 @@ from wacryptolib.cryptainer import (
     decrypt_payload_from_cryptainer,
     gather_trustee_dependencies,
     request_decryption_authorizations,
-    CRYPTAINER_TRUSTEE_TYPES, OperationReport,
+    CRYPTAINER_TRUSTEE_TYPES,
 )
 from wacryptolib.exceptions import (
     KeyDoesNotExist,
@@ -29,7 +29,6 @@ from wacryptolib.exceptions import (
 )
 from wacryptolib.jsonrpc_client import JsonRpcProxy, status_slugs_response_error_handler
 from wacryptolib.keygen import load_asymmetric_key_from_pem_bytestring
-from wacryptolib.keystore import InMemoryKeystore
 from wacryptolib.keystore import generate_free_keypair_for_least_provisioned_key_algo
 from wacryptolib.scaffolding import (
     check_keystore_basic_get_set_api,

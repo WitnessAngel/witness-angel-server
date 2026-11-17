@@ -12,7 +12,6 @@ from schema import And, Or, Optional as OptionalKey, Schema, SchemaError
 
 from wacryptolib.cipher import SUPPORTED_CIPHER_ALGOS
 from wacryptolib.exceptions import (
-    SchemaValidationError,
     KeystoreAlreadyExists,
     KeyDoesNotExist,
     ExistenceError,
